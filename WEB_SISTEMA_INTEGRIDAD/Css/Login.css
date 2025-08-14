@@ -1,0 +1,30 @@
+﻿body {
+    background-color: #e9ecef;
+}
+
+.login {
+    display: inline-block;
+    padding: 20px 40px;
+    width: 500px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    box-shadow: 5px 10px 10px #ddd;
+    background-color: #fff
+}
+
+.app-login {
+    padding-top: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.btn-login {
+    width: 120px;
+    height: 45px;
+}
+
+.input-group-text {
+    background-color: transparent;
+    border-right: 0;
+}

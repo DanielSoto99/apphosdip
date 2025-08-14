@@ -1,0 +1,1408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="Info_UsuarioIntranet_desencripta">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Clave" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioIntranet_desencriptaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Info_UsuarioIntranet_desencriptaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioIntranet_UPDUSRCLV">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="USR" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="PWD" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioIntranet_UPDUSRCLVResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Info_UsuarioIntranet_UPDUSRCLVResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioIntranet_encripta">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Clave" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioIntranet_encriptaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Info_UsuarioIntranet_encriptaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioIntranet">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Usuario" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Clave" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioIntranetResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Info_UsuarioIntranetResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioRRHH">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Rut" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_UsuarioRRHHResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Info_UsuarioRRHHResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_Paciente_UltimaHospitalizado_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="RutPac" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_Paciente_UltimaHospitalizado_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Info_Paciente_UltimaHospitalizado_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_Paciente_RUT">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="RutPac" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="_IdPaciente" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_Paciente_RUTResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Info_Paciente_RUTResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BTN_AccesoInfoPacHosp_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_Rut_Pac" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BTN_AccesoInfoPacHosp_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_BTN_AccesoInfoPacHosp_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BSCHisto_SrvCamas_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_FolioHosp" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BSCHisto_SrvCamas_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_BSCHisto_SrvCamas_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BSCMedico_Firma_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_Rut_Medico" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="HASH" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_APPNumber" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BSCMedico_Firma_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_BSCMedico_Firma_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_HOSCAR_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="RutPac" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Fech_tras2Atras" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_HOSCAR_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_Paciente_HOSCAR_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BSCPaciente_RUT_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_RutPac" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BSCPaciente_RUT_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_BSCPaciente_RUT_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BSCPaciente_CMC_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="_Cmc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_BSCPaciente_CMC_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_BSCPaciente_CMC_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_Hospitalizado_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="RutPac" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="_IdPaciente" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_Hospitalizado_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_Paciente_Hospitalizado_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_FOLIOHOSP" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="_IDPACIENTE" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="RutPac" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="IdServicio" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Paciente_VerHOSCAR_Docu_Traslado_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="RutPac" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Fech_tras2Atras" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Paciente_VerHOSCAR_Docu_Traslado_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Paciente_VerHOSCAR_Docu_Traslado_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_EXALAB_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_RutPac" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_Paciente_EXALAB_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_Paciente_EXALAB_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="INFO_ROLexporta_prescipcion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_NROL" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="INFO_ROLexporta_prescipcionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="INFO_ROLexporta_prescipcionResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_HISTORICAS_FHOSP_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_FHOSP" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_HISTORICAS_FHOSP_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_ROL_HISTORICAS_FHOSP_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_FHOSP" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_FHOSP" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="_RUTMEDICO" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_PROA_DOCUMENTOS_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_NDOCPROA" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_PROA_DOCUMENTOS_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_ROL_PROA_DOCUMENTOS_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_NROL" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TIPO_ROL" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_Imagenologia_holder">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="_NUM_OT" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Info_Imagenologia_holderResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Info_Imagenologia_holderResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CrearInterconsultasHosp">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="FOLIOHOS" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="RunPaciente" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Edad" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="RunSolicitante" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="IdEspecialidad" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="IdServicio" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Diag" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Sintomas" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SeDesea" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="nota" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="TOKEN" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="_Usr_Cns_WS" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="_TIPO_WS" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CrearInterconsultasHospResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CrearInterconsultasHospResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EDELPHY_AbreHistorialPaciente">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="runPaciente" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EDELPHY_AbreHistorialPacienteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EDELPHY_AbreHistorialPacienteResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EDELPHY_AbrePeticionTransfusion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="FOLIOHOS" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="runSolicitante" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EDELPHY_AbrePeticionTransfusionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EDELPHY_AbrePeticionTransfusionResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EDELPHY_AbreProcedimientoTerapeutico">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="FOLIOHOS" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="runSolicitante" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EDELPHY_AbreProcedimientoTerapeuticoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EDELPHY_AbreProcedimientoTerapeuticoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="Info_UsuarioIntranet_desencriptaSoapIn">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioIntranet_desencripta" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioIntranet_desencriptaSoapOut">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioIntranet_desencriptaResponse" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioIntranet_UPDUSRCLVSoapIn">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioIntranet_UPDUSRCLV" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioIntranet_UPDUSRCLVSoapOut">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioIntranet_UPDUSRCLVResponse" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioIntranet_encriptaSoapIn">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioIntranet_encripta" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioIntranet_encriptaSoapOut">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioIntranet_encriptaResponse" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioIntranetSoapIn">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioIntranet" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioIntranetSoapOut">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioIntranetResponse" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioRRHHSoapIn">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioRRHH" />
+  </wsdl:message>
+  <wsdl:message name="Info_UsuarioRRHHSoapOut">
+    <wsdl:part name="parameters" element="tns:Info_UsuarioRRHHResponse" />
+  </wsdl:message>
+  <wsdl:message name="Info_Paciente_UltimaHospitalizado_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:Info_Paciente_UltimaHospitalizado_holder" />
+  </wsdl:message>
+  <wsdl:message name="Info_Paciente_UltimaHospitalizado_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:Info_Paciente_UltimaHospitalizado_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="Info_Paciente_RUTSoapIn">
+    <wsdl:part name="parameters" element="tns:Info_Paciente_RUT" />
+  </wsdl:message>
+  <wsdl:message name="Info_Paciente_RUTSoapOut">
+    <wsdl:part name="parameters" element="tns:Info_Paciente_RUTResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BTN_AccesoInfoPacHosp_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BTN_AccesoInfoPacHosp_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BTN_AccesoInfoPacHosp_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BTN_AccesoInfoPacHosp_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BSCHisto_SrvCamas_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BSCHisto_SrvCamas_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BSCHisto_SrvCamas_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BSCHisto_SrvCamas_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BSCMedico_Firma_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BSCMedico_Firma_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BSCMedico_Firma_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BSCMedico_Firma_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_HOSCAR_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_HOSCAR_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_HOSCAR_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_HOSCAR_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BSCPaciente_RUT_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BSCPaciente_RUT_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BSCPaciente_RUT_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BSCPaciente_RUT_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BSCPaciente_CMC_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BSCPaciente_CMC_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_BSCPaciente_CMC_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_BSCPaciente_CMC_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_Hospitalizado_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_Hospitalizado_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_Hospitalizado_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_Hospitalizado_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="Paciente_VerHOSCAR_Docu_Traslado_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:Paciente_VerHOSCAR_Docu_Traslado_holder" />
+  </wsdl:message>
+  <wsdl:message name="Paciente_VerHOSCAR_Docu_Traslado_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:Paciente_VerHOSCAR_Docu_Traslado_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_EXALAB_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_EXALAB_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_Paciente_EXALAB_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_Paciente_EXALAB_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="INFO_ROLexporta_prescipcionSoapIn">
+    <wsdl:part name="parameters" element="tns:INFO_ROLexporta_prescipcion" />
+  </wsdl:message>
+  <wsdl:message name="INFO_ROLexporta_prescipcionSoapOut">
+    <wsdl:part name="parameters" element="tns:INFO_ROLexporta_prescipcionResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_HISTORICAS_FHOSP_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_HISTORICAS_FHOSP_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_HISTORICAS_FHOSP_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_HISTORICAS_FHOSP_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_PROA_DOCUMENTOS_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_PROA_DOCUMENTOS_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_PROA_DOCUMENTOS_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_PROA_DOCUMENTOS_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holder" />
+  </wsdl:message>
+  <wsdl:message name="FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="Info_Imagenologia_holderSoapIn">
+    <wsdl:part name="parameters" element="tns:Info_Imagenologia_holder" />
+  </wsdl:message>
+  <wsdl:message name="Info_Imagenologia_holderSoapOut">
+    <wsdl:part name="parameters" element="tns:Info_Imagenologia_holderResponse" />
+  </wsdl:message>
+  <wsdl:message name="CrearInterconsultasHospSoapIn">
+    <wsdl:part name="parameters" element="tns:CrearInterconsultasHosp" />
+  </wsdl:message>
+  <wsdl:message name="CrearInterconsultasHospSoapOut">
+    <wsdl:part name="parameters" element="tns:CrearInterconsultasHospResponse" />
+  </wsdl:message>
+  <wsdl:message name="EDELPHY_AbreHistorialPacienteSoapIn">
+    <wsdl:part name="parameters" element="tns:EDELPHY_AbreHistorialPaciente" />
+  </wsdl:message>
+  <wsdl:message name="EDELPHY_AbreHistorialPacienteSoapOut">
+    <wsdl:part name="parameters" element="tns:EDELPHY_AbreHistorialPacienteResponse" />
+  </wsdl:message>
+  <wsdl:message name="EDELPHY_AbrePeticionTransfusionSoapIn">
+    <wsdl:part name="parameters" element="tns:EDELPHY_AbrePeticionTransfusion" />
+  </wsdl:message>
+  <wsdl:message name="EDELPHY_AbrePeticionTransfusionSoapOut">
+    <wsdl:part name="parameters" element="tns:EDELPHY_AbrePeticionTransfusionResponse" />
+  </wsdl:message>
+  <wsdl:message name="EDELPHY_AbreProcedimientoTerapeuticoSoapIn">
+    <wsdl:part name="parameters" element="tns:EDELPHY_AbreProcedimientoTerapeutico" />
+  </wsdl:message>
+  <wsdl:message name="EDELPHY_AbreProcedimientoTerapeuticoSoapOut">
+    <wsdl:part name="parameters" element="tns:EDELPHY_AbreProcedimientoTerapeuticoResponse" />
+  </wsdl:message>
+  <wsdl:portType name="WebserviceFClinicaSoap">
+    <wsdl:operation name="Info_UsuarioIntranet_desencripta">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">desencripta Clave.).</wsdl:documentation>
+      <wsdl:input message="tns:Info_UsuarioIntranet_desencriptaSoapIn" />
+      <wsdl:output message="tns:Info_UsuarioIntranet_desencriptaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet_UPDUSRCLV">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Update usr).</wsdl:documentation>
+      <wsdl:input message="tns:Info_UsuarioIntranet_UPDUSRCLVSoapIn" />
+      <wsdl:output message="tns:Info_UsuarioIntranet_UPDUSRCLVSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet_encripta">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">ENCRIPTA Clave.).</wsdl:documentation>
+      <wsdl:input message="tns:Info_UsuarioIntranet_encriptaSoapIn" />
+      <wsdl:output message="tns:Info_UsuarioIntranet_encriptaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de usuario de INTRANET. &lt;br&gt;Recibe como parámetro el RUT(sin puntos, guión o dígito verificador.) y Clave sin encriptar.</wsdl:documentation>
+      <wsdl:input message="tns:Info_UsuarioIntranetSoapIn" />
+      <wsdl:output message="tns:Info_UsuarioIntranetSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioRRHH">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de usuario de RRHH. &lt;br&gt;Recibe como parámetro el RUT(sin puntos, guión o dígito verificador.).</wsdl:documentation>
+      <wsdl:input message="tns:Info_UsuarioRRHHSoapIn" />
+      <wsdl:output message="tns:Info_UsuarioRRHHSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Info_Paciente_UltimaHospitalizado_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de ultima hospitalizacion&lt;br&gt;Recibe como parámetro el RUT(sin puntos, guión o dígito verificador.) y TOKEN de valizacion.</wsdl:documentation>
+      <wsdl:input message="tns:Info_Paciente_UltimaHospitalizado_holderSoapIn" />
+      <wsdl:output message="tns:Info_Paciente_UltimaHospitalizado_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Info_Paciente_RUT">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de REGISTRO DE PACIENTE &lt;br&gt;Recibe como parámetro el RUT PACIENTE(sin puntos, guión o dígito verificador.).</wsdl:documentation>
+      <wsdl:input message="tns:Info_Paciente_RUTSoapIn" />
+      <wsdl:output message="tns:Info_Paciente_RUTSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BTN_AccesoInfoPacHosp_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Conjunto de Botonoes de  acceso a inforamcion de paciente .</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_BTN_AccesoInfoPacHosp_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_BTN_AccesoInfoPacHosp_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCHisto_SrvCamas_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera informacion Hsitotrica de traslados mediante folio hospitalizacion</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_BSCHisto_SrvCamas_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_BSCHisto_SrvCamas_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCMedico_Firma_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera losFirma Medicos NO TE CREO QUE TODAVIA HA MAS &lt;br&gt;Recibe como parámetro el RUT PACIENTE(sin puntos, guión o dígito verificador.).</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_BSCMedico_Firma_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_BSCMedico_Firma_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HOSCAR_holder">
+      <wsdl:input message="tns:FCLINICA_Paciente_HOSCAR_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_Paciente_HOSCAR_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCPaciente_RUT_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de PACIENTE POR RUT. &lt;br&gt;Recibe como RUT y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_BSCPaciente_RUT_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_BSCPaciente_RUT_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCPaciente_CMC_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de PACIENTE POR CMC. &lt;br&gt;Recibe como RUT y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_BSCPaciente_CMC_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_BSCPaciente_CMC_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_Hospitalizado_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de usuario HOSPITALIZACION &lt;br&gt;Recibe como parámetro el RUT(sin puntos, guión o dígito verificador.).</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_Paciente_Hospitalizado_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_Paciente_Hospitalizado_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera RECETAS PROA DOCUMENTOS. &lt;br&gt;Recibe _NDOCPROA y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de Historicos de Hospitalizaciones. &lt;br&gt;Recibe como parámetro el Rut(TOKEN DE SEGURIDAD).</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los datos de Hospitalizados por servicio. &lt;br&gt;Recibe como parámetro el Servicio(TOKEN DE SEGURIDAD).</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Paciente_VerHOSCAR_Docu_Traslado_holder">
+      <wsdl:input message="tns:Paciente_VerHOSCAR_Docu_Traslado_holderSoapIn" />
+      <wsdl:output message="tns:Paciente_VerHOSCAR_Docu_Traslado_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_EXALAB_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera los EXAMENES DE LABORATORIO de PACIENTE POR RUT. &lt;br&gt;Recibe como RUT y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_Paciente_EXALAB_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_Paciente_EXALAB_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="INFO_ROLexporta_prescipcion">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Exporta prescripciones desde RECETA ELECTRONICA. &lt;br&gt;Recibe NROL -- TOKEN  -  USUARIO - TIPO WS...</wsdl:documentation>
+      <wsdl:input message="tns:INFO_ROLexporta_prescipcionSoapIn" />
+      <wsdl:output message="tns:INFO_ROLexporta_prescipcionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_HISTORICAS_FHOSP_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera RECETAS HISTORICAS. &lt;br&gt;Recibe FHOSP y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_ROL_HISTORICAS_FHOSP_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_ROL_HISTORICAS_FHOSP_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera RECETAS HISTORICAS Activas FCLINICA. &lt;br&gt;Recibe FHOSP y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera RECETAS HISTORICAS. &lt;br&gt;Recibe FHOSP, RUT MEDICO y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_PROA_DOCUMENTOS_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera RECETAS PROA DOCUMENTOS. &lt;br&gt;Recibe _NDOCPROA y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_ROL_PROA_DOCUMENTOS_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_ROL_PROA_DOCUMENTOS_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holder">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Recupera RECETA DOCUMENTO. &lt;br&gt;Recibe _NROL, TIPO (SM/R) y TOKEN...</wsdl:documentation>
+      <wsdl:input message="tns:FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holderSoapIn" />
+      <wsdl:output message="tns:FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Info_Imagenologia_holder">
+      <wsdl:input message="tns:Info_Imagenologia_holderSoapIn" />
+      <wsdl:output message="tns:Info_Imagenologia_holderSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CrearInterconsultasHosp">
+      <wsdl:input message="tns:CrearInterconsultasHospSoapIn" />
+      <wsdl:output message="tns:CrearInterconsultasHospSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbreHistorialPaciente">
+      <wsdl:input message="tns:EDELPHY_AbreHistorialPacienteSoapIn" />
+      <wsdl:output message="tns:EDELPHY_AbreHistorialPacienteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbrePeticionTransfusion">
+      <wsdl:input message="tns:EDELPHY_AbrePeticionTransfusionSoapIn" />
+      <wsdl:output message="tns:EDELPHY_AbrePeticionTransfusionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbreProcedimientoTerapeutico">
+      <wsdl:input message="tns:EDELPHY_AbreProcedimientoTerapeuticoSoapIn" />
+      <wsdl:output message="tns:EDELPHY_AbreProcedimientoTerapeuticoSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WebserviceFClinicaSoap" type="tns:WebserviceFClinicaSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Info_UsuarioIntranet_desencripta">
+      <soap:operation soapAction="http://tempuri.org/Info_UsuarioIntranet_desencripta" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet_UPDUSRCLV">
+      <soap:operation soapAction="http://tempuri.org/Info_UsuarioIntranet_UPDUSRCLV" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet_encripta">
+      <soap:operation soapAction="http://tempuri.org/Info_UsuarioIntranet_encripta" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet">
+      <soap:operation soapAction="http://tempuri.org/Info_UsuarioIntranet" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioRRHH">
+      <soap:operation soapAction="http://tempuri.org/Info_UsuarioRRHH" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_Paciente_UltimaHospitalizado_holder">
+      <soap:operation soapAction="http://tempuri.org/Info_Paciente_UltimaHospitalizado_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_Paciente_RUT">
+      <soap:operation soapAction="http://tempuri.org/Info_Paciente_RUT" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BTN_AccesoInfoPacHosp_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_BTN_AccesoInfoPacHosp_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCHisto_SrvCamas_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_BSCHisto_SrvCamas_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCMedico_Firma_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_BSCMedico_Firma_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HOSCAR_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_Paciente_HOSCAR_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCPaciente_RUT_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_BSCPaciente_RUT_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCPaciente_CMC_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_BSCPaciente_CMC_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_Hospitalizado_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_Paciente_Hospitalizado_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Paciente_VerHOSCAR_Docu_Traslado_holder">
+      <soap:operation soapAction="http://tempuri.org/Paciente_VerHOSCAR_Docu_Traslado_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_EXALAB_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_Paciente_EXALAB_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="INFO_ROLexporta_prescipcion">
+      <soap:operation soapAction="http://tempuri.org/INFO_ROLexporta_prescipcion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_HISTORICAS_FHOSP_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_ROL_HISTORICAS_FHOSP_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_PROA_DOCUMENTOS_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_ROL_PROA_DOCUMENTOS_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holder">
+      <soap:operation soapAction="http://tempuri.org/FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_Imagenologia_holder">
+      <soap:operation soapAction="http://tempuri.org/Info_Imagenologia_holder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CrearInterconsultasHosp">
+      <soap:operation soapAction="http://tempuri.org/CrearInterconsultasHosp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbreHistorialPaciente">
+      <soap:operation soapAction="http://tempuri.org/EDELPHY_AbreHistorialPaciente" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbrePeticionTransfusion">
+      <soap:operation soapAction="http://tempuri.org/EDELPHY_AbrePeticionTransfusion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbreProcedimientoTerapeutico">
+      <soap:operation soapAction="http://tempuri.org/EDELPHY_AbreProcedimientoTerapeutico" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebserviceFClinicaSoap12" type="tns:WebserviceFClinicaSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Info_UsuarioIntranet_desencripta">
+      <soap12:operation soapAction="http://tempuri.org/Info_UsuarioIntranet_desencripta" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet_UPDUSRCLV">
+      <soap12:operation soapAction="http://tempuri.org/Info_UsuarioIntranet_UPDUSRCLV" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet_encripta">
+      <soap12:operation soapAction="http://tempuri.org/Info_UsuarioIntranet_encripta" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioIntranet">
+      <soap12:operation soapAction="http://tempuri.org/Info_UsuarioIntranet" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_UsuarioRRHH">
+      <soap12:operation soapAction="http://tempuri.org/Info_UsuarioRRHH" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_Paciente_UltimaHospitalizado_holder">
+      <soap12:operation soapAction="http://tempuri.org/Info_Paciente_UltimaHospitalizado_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_Paciente_RUT">
+      <soap12:operation soapAction="http://tempuri.org/Info_Paciente_RUT" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BTN_AccesoInfoPacHosp_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_BTN_AccesoInfoPacHosp_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCHisto_SrvCamas_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_BSCHisto_SrvCamas_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCMedico_Firma_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_BSCMedico_Firma_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HOSCAR_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_Paciente_HOSCAR_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCPaciente_RUT_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_BSCPaciente_RUT_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_BSCPaciente_CMC_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_BSCPaciente_CMC_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_Hospitalizado_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_Paciente_Hospitalizado_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_Paciente_ALERGIAS_HOSPITALIZADOS_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_Paciente_HISTO_HOSPITALIZADOS_EPICRISIS_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_Paciente_HOSPITALIZADO_IDSERVICIO_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Paciente_VerHOSCAR_Docu_Traslado_holder">
+      <soap12:operation soapAction="http://tempuri.org/Paciente_VerHOSCAR_Docu_Traslado_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_Paciente_EXALAB_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_Paciente_EXALAB_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="INFO_ROLexporta_prescipcion">
+      <soap12:operation soapAction="http://tempuri.org/INFO_ROLexporta_prescipcion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_HISTORICAS_FHOSP_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_ROL_HISTORICAS_FHOSP_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_ROL_ACTIVAS_HOY_FUTURO_FOLIOH_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_ROL_HISTORICAS_BORRADOR_MEDICO_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_PROA_DOCUMENTOS_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_ROL_PROA_DOCUMENTOS_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holder">
+      <soap12:operation soapAction="http://tempuri.org/FCLINICA_ROL_DOCUMENTO_DETALE_FHOSP_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Info_Imagenologia_holder">
+      <soap12:operation soapAction="http://tempuri.org/Info_Imagenologia_holder" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CrearInterconsultasHosp">
+      <soap12:operation soapAction="http://tempuri.org/CrearInterconsultasHosp" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbreHistorialPaciente">
+      <soap12:operation soapAction="http://tempuri.org/EDELPHY_AbreHistorialPaciente" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbrePeticionTransfusion">
+      <soap12:operation soapAction="http://tempuri.org/EDELPHY_AbrePeticionTransfusion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EDELPHY_AbreProcedimientoTerapeutico">
+      <soap12:operation soapAction="http://tempuri.org/EDELPHY_AbreProcedimientoTerapeutico" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebserviceFClinica">
+    <wsdl:port name="WebserviceFClinicaSoap" binding="tns:WebserviceFClinicaSoap">
+      <soap:address location="http://168.88.162.229/WebServiceRol/WebserviceFClinica.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebserviceFClinicaSoap12" binding="tns:WebserviceFClinicaSoap12">
+      <soap12:address location="http://168.88.162.229/WebServiceRol/WebserviceFClinica.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

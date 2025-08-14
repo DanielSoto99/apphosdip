@@ -1,0 +1,41 @@
+﻿/* Estilos personalizados para tablas Bootstrap 4.4.1 */
+
+/* Redondear bordes de la tabla */
+.table-rounded {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+    /* Bordes internos entre celdas */
+    .table-rounded td, .table-rounded th {
+        border: 1px solid #dee2e6;
+    }
+
+/* Fondo blanco para la tabla */
+.table-rounded {
+    background-color: #fff;
+}
+
+    /* Estilizar el encabezado */
+    .table-rounded thead th {
+        font-weight: bold;
+        text-align: center;
+    }
+
+    /* Estilizar las filas alternas */
+    .table-rounded tbody tr:nth-child(even) {
+        background-color: #f8f9fa; /* Color más claro */
+    }
+
+    /* Espaciado entre celdas */
+    .table-rounded td {
+        text-align: center; /* Centrar contenido */
+    }
+
+/* Sombra ligera para la tabla */
+.table-shadow {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

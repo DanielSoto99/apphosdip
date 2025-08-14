@@ -1,0 +1,185 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="MasterSistemaIntegridad.master.vb" Inherits="WEB_SISTEMA_INTEGRIDAD.MasterSistemaIntegridad" %>
+
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Administrador DGDP</title>
+
+    <!-- CSS -->
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="Images/favicon.ico" type="image/x-icon" />
+
+    <!-- Admin Lte -->
+    <link rel="stylesheet" href="dist/css/adminlte.css" />
+    <!-- Toastr -->
+    <link href="Librerias/Toast/build/toastr.css" rel="stylesheet" />
+    <!-- SweetAlert2 -->
+    <link href="Librerias/SweetAlert2/sweetAlert2.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link href="Librerias/FontAwseome-6.7.1/css/all.min.css" rel="stylesheet" />
+    <!-- Hoja Estilos APP -->
+    <link href="Css/Styles.css" rel="stylesheet" />
+    <!-- DataTables -->
+    <link href="Librerias/DataTable/datatables.min.css" rel="stylesheet" />
+    <!-- SummerNote -->
+    <link href="Librerias/SummerNote/summernote-bs4.min.css" rel="stylesheet" />
+    <!-- Select2 -->
+    <link href="Librerias/Select2/Select2.css" rel="stylesheet" />
+    <link href="librerias/select2/Select2-Bootstrap4.css" rel="stylesheet" />
+    <!-- Estilos Personalizados -->
+    <link href="Css/Master.css" rel="stylesheet" />
+
+    <!-- JS -->
+    <!-- Jquery -->
+    <script src="Librerias/Jquery-3.7.1/Jquery3.7.1.js"></script>
+    <!-- DataTable -->
+    <script src="Librerias/DataTable/datatables.min.js"></script>
+    <!-- JsZip -->
+    <script src="Librerias/JsZip/jszip.min.js"></script>
+    <!-- PdfMake -->
+    <script src="Librerias/PdfMake/pdfmake.min.js"></script>
+    <script src="Librerias/PdfMake/vfs_fonts.js"></script>
+    <!-- Moment.js -->
+    <script src="Librerias/Moment/moment.js"></script>
+    <script src="Librerias/Moment/datetime-moment.js"></script>
+
+    <!-- Bootstrap -->
+    <script src="Librerias/bootstrap-4.4.1/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome -->
+    <script src="Librerias/FontAwseome-6.7.1/js/all.min.js"></script>
+    <!-- Toastr  -->
+    <script src="Librerias/Toast/build/toastr.min.js"></script>
+    <!-- SweetAlert2 -->
+    <script src="Librerias/SweetAlert2/SweetAlert2.js"></script>
+    <!-- Popper -->
+    <script src="Librerias/Popper/popper.min.js"></script>
+    <!-- Select2 -->
+    <script src="Librerias/Select2/Select2.js"></script>
+    <!-- SummerNote -->
+    <script src="Librerias/SummerNote/summernote-bs4.js"></script>
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body class="hold-transition sidebar-mini">
+
+    <!-- INICIO NAVBAR SUPERIOR-->
+    <nav class="main-header navbar navbar-expand navbar-info navbar-dark">
+        <!-- Menus superiores desde la izquierda-->
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
+            </li>
+        </ul>
+        <!-- INICIO MENU SUPERIORES derechos desplegables, tipo íconos (mensajes y notificaciones)-->
+         <ul class="navbar-nav ml-auto">
+            <!-- INICIO identificación del USUARIO-->
+            <li class="nav-item dropdown user-menu">
+                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">
+                    <asp:Image ID="FotoUser" runat="server" class="user-image img-circle elevation-2" />
+                    <span class="d-none d-md-inline">
+                        <asp:Label Text="Nombre" runat="server" ID="Lbluser" />
+                    </span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
+                    <!-- Tarjeta del usuario, Los datos se consultan en Default.aspx.vb-->
+                    <li class="user-header bg-info">
+                        <asp:Image ID="Pf_Img" runat="server" class="img-circle elevation-2" /><!--Height="120px"-->
+
+                        <p class="card-outline card-lightblue">
+                            <asp:Label Text="NombreUsuario" runat="server" ID="Pf_Nombre" />
+                            -
+                            <asp:Label Text="Cargo" runat="server" ID="Pf_Cargo" />
+                            <small>
+                                <asp:Label Text="Cargo" runat="server" ID="Pf_Servicio" />
+                            </small>
+                        </p>
+                    </li>
+                    <!-- Menu Footer-->
+                    <li class="user-footer">
+                        <a href="Default.aspx" class="btn btn-danger btn-block">
+                            <i class="fas fa-power-off"></i>&nbsp;Cerrar Sesión </a>
+                    </li>
+                </ul>
+            </li>
+            <!-- FIN identificación del USUARIO -->
+        </ul>
+        <!-- FIN Menú SUPERIORES derechos desplegables, tipo íconos (mensajes y notificaciones) -->
+    </nav>
+    <!-- FIN NAVBAR SUPERIOR -->
+
+
+    <!-- Inicio Sidebar Lateral -->
+
+
+
+    <!-- INICIO MENÚ LATERAL PRINCIPAL -->
+    <aside class="main-sidebar sidebar-dark-primary elevation-4" style="position: fixed">
+
+        <!-- Logo HosDip -->
+        <a href="http://168.88.162.229/app_new_intranet/Default.aspx" class="brand-link">
+            <img src="Images/logo_40x40.png" alt="Hospital Dipreca" class="brand-image img-circle elevation-3" style="opacity: .8">
+            <span class="brand-text font-weight-light">Intranet</span>
+        </a>
+
+        <div class="sidebar">
+
+            <!-- Inicio de los Menus desplegables o fijos -->
+            <nav class="mt-2">
+                <ul class="nav nav-pills nav-sidebar nav-child-indent flex-column" data-widget="treeview" role="menu" data-accordion="false">
+                    <li class='nav-item'></li>
+                    <asp:PlaceHolder ID="PHMenu" runat="server" />
+
+                </ul>
+            </nav>
+            <!-- Fin de los Menus desplegables o fijos -->
+        </div>
+    </aside>
+    <!-- FIN MENÚ LATERAL PRINCIPAL -->
+
+
+    <form id="form1" runat="server" enctype="multipart/form-data">
+        <asp:ScriptManager ID="ScriptManager1" runat="server" EnablePageMethods="true" />
+        <!-- Renderizado del contenido de la página-->
+        <div class="content-wrapper">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+        </div>
+    </form>
+
+
+    <!--/Fin contenido-->
+
+    <footer class="main-footer">
+        <span>Sistema desarrollado por Informática - <a href="https://www.hospitaldipreca.cl" target="_blank">Hospital Dipreca</a> &copy; 2025</span>
+        <div class="float-right d-none d-sm-inline">Version 11.08.2025.01</div>
+    </footer>
+
+    <script src="dist/js/adminlte.min.js"></script>
+
+    <script type="text/javascript">
+        let timeout;
+
+        // Función para recargar la página
+        function reloadPage() {
+            window.location.replace("inicio.aspx");;
+        }
+
+        // Función para reiniciar el temporizador cuando hay interacción
+        function resetTimer() {
+            clearTimeout(timeout);
+            // Recarga después de 20 minutos de inactividad (1200000 ms)
+            timeout = setTimeout(reloadPage, 1200000);
+        }
+
+        // Detectar eventos de interacción del usuario
+        window.onload = resetTimer;
+        document.onmousemove = resetTimer;
+        document.keydown = resetTimer;
+        document.onscroll = resetTimer;
+        document.onclick = resetTimer;
+    </script>
+
+</body>
+
+</html>

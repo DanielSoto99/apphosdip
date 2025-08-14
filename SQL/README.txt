@@ -1,0 +1,1 @@
+Sript completo de la base de datos(vacía) para importarla en BD producción y realizar el despliegue. 

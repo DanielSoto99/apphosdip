@@ -1,0 +1,2 @@
+﻿# APP_CAPACITACION
+Aplicativo para gestionar el sistema de integridad en intranet HOSDIP

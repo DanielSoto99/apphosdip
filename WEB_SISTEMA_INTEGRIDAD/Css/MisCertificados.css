@@ -1,0 +1,36 @@
+﻿.list-group-item.active {
+    border-color: #107584 !important;
+}
+/* Personalización mínima, usando lo que ya ofrece Bootstrap */
+.consulta-item.active {
+    background-color: #4cabbb;
+    color: white;
+}
+
+/* Efecto de hover y cambio de cursor */
+.consulta-item:hover {
+    background-color: #4cabbb;
+    cursor: pointer;
+    color: white;
+    border-left: 5px solid #107584;
+    /* Borde azul más oscuro al pasar el mouse */
+}
+
+/* Scroll para la lista de consultas */
+#consultasList {
+    max-height: 300px; /* Limita la altura a 300px */
+    overflow-y: auto;
+}
+
+/* Scroll para la tabla del historial de consultas */
+.table-responsive {
+    max-height: 300px; /* Limita la altura a 300px */
+    overflow-y: auto;
+}
+
+
+@media(min-width:1200px) {
+    .container, .container-sm, .container-md, .container-lg, .container-xl {
+        max-width: 98% !important;
+    }
+}
